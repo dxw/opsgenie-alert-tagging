@@ -1,5 +1,5 @@
 source "https://rubygems.org"
-ruby "~> 4.0.0"
+ruby "~> 4.1.0"
 
 gem 'httparty'
 gem 'csv'
